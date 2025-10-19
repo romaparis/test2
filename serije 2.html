@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Serija - Demo Epizode</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+    padding: 20px;
+  }
+  h1 {
+    text-align: center;
+    color: #333;
+  }
+  #episodes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  #episodes button {
+    margin: 5px;
+    padding: 10px 20px;
+    background: #007BFF;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  #episodes button:hover {
+    background: #0056b3;
+  }
+  video {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    border: 2px solid #333;
+    border-radius: 10px;
+    background: black;
+  }
+</style>
+</head>
+<body>
+
+<h1>Serija: Naslov Serije</h1>
+
+<div id="episodes">
+  <button onclick="playEpisode('https://fv5-5.files.fm/thumb_video/4gd8zdy7e3.mp4?v=1760881728&PHPSESSID=b2eaa1a62571df20f6feaeeba06b19c812e4d604')">Epizoda 1</button>
+  <button onclick="playEpisode('video/epizoda2.mp4')">Epizoda 2</button>
+  <button onclick="playEpisode('video/epizoda3.mp4')">Epizoda 3</button>
+  <button onclick="playEpisode('video/epizoda4.mp4')">Epizoda 4</button>
+  <button onclick="playEpisode('video/epizoda5.mp4')">Epizoda 5</button>
+  <button onclick="playEpisode('video/epizoda6.mp4')">Epizoda 6</button>
+  <button onclick="playEpisode('video/epizoda7.mp4')">Epizoda 7</button>
+  <button onclick="playEpisode('video/epizoda8.mp4')">Epizoda 8</button>
+  <button onclick="playEpisode('video/epizoda9.mp4')">Epizoda 9</button>
+  <button onclick="playEpisode('video/epizoda10.mp4')">Epizoda 10</button>
+</div>
+
+<video id="player" width="800" height="450" controls>
+  <source src="video/epizoda1.mp4" type="video/mp4">
+  Vaš preglednik ne podržava video tag.
+</video>
+
+<script>
+function playEpisode(src) {
+    const player = document.getElementById('player');
+    player.src = src;
+    player.play();
+}
+</script>
+
+</body>
+</html>
